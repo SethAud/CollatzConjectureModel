@@ -136,7 +136,6 @@ public class Collatz extends JFrame {
         animationTimer.start();
     }
     private void resetChart() {
-        // The tutorial I watched wrote it like this.
         // resets the chart and the timer
         chart = new XYChartBuilder()
                 .width(800)
@@ -155,6 +154,6 @@ public class Collatz extends JFrame {
         chartPanel.add(chartWrapper, BorderLayout.CENTER);
         chartPanel.revalidate();
         chartPanel.repaint();
-        
+
     }
 }
